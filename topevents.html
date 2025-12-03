@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Events</title>
+    <link rel="stylesheet" href="topevents.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">EventHub</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="businesspage.html">Businesses</a></li>
+            <li><a href="talent.html">Talents</a></li>
+            <li><a href="talent.html">Top Events</a></li>
+        </ul>
+    </nav>
+
+    <div class="events-container">
+        <h2>Top Events</h2>
+
+        <!-- Post Event Button -->
+        <button id="postEventBtn">Post New Event</button>
+
+        <!-- Event Posting Form -->
+        <div class="form-container" id="eventFormContainer" style="display:none;">
+            <h3>Post a Top Event</h3>
+            <form id="eventForm">
+                <input type="text" placeholder="Event Name" required id="eventName">
+                <textarea placeholder="Event Details" required id="eventDetails"></textarea>
+                <input type="file" accept="image/*" id="eventImage" required>
+                <button type="submit">Submit Event</button>
+            </form>
+        </div>
+
+        <!-- Display posted events -->
+        <div id="eventList" class="event-grid"></div>
+    </div>
+
+    <script src="topevents.js"></script>
+</body>
+</html>

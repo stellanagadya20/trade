@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Talent</title>
+    <link rel="stylesheet" href="talent.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <a href="index.html">MyPlatform</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="businesspage.html">Business</a></li>
+            <li><a href="talents.html" class="active">Talent</a></li>
+            <li><a href="topevents.html">Top Events</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Header / Search -->
+    <header>
+        <h1>Find Your Next Talent</h1>
+        <p>Connect with your next customer</p>
+        <input type="text" id="searchInput" placeholder="Search talents by name, skill, or category...">
+    </header>
+
+    <!-- Talent Grid -->
+    <main>
+        <div id="talentList" class="talent-grid"></div>
+    </main>
+
+    <script src="talent.js"></script>
+    <script src="nav.js"></script>
+</body>
+</html>
+

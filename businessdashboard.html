@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Business Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<h2>Business Dashboard</h2>
+
+<!-- Business Info -->
+<section class="dashboard-section">
+    <h3>Business Info</h3>
+    <form id="businessInfoForm">
+        <input type="text" id="bizName" placeholder="Business Name" required><br><br>
+        <input type="text" id="bizCategory" placeholder="Category" required><br><br>
+        <textarea id="bizDescription" placeholder="Business Description"></textarea><br><br>
+        <button type="submit">Save Business Info</button>
+    </form>
+</section>
+
+<hr>
+
+<!-- Catalogue Upload -->
+<section class="dashboard-section">
+    <h3>Upload Images & Videos</h3>
+    <input type="file" id="fileInput" multiple accept="image/*,video/*"><br><br>
+    <button id="uploadBtn">Add to Catalogue</button>
+    <div id="cataloguePreview" class="media-grid"></div>
+</section>
+
+<hr>
+
+<!-- Status Update -->
+<section class="dashboard-section">
+    <h3>Status Updates</h3>
+    <textarea id="statusInput" placeholder="Share a new status..."></textarea><br><br>
+    <button id="statusBtn">Post Status</button>
+    <div id="statusFeed"></div>
+</section>
+
+<script src="businessdashboard.js"></script>
+</body>
+</html>
